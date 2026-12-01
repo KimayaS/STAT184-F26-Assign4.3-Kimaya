@@ -12,3 +12,5 @@ The results showed that men had a higher overall admission rate than women. Howe
 
 <img width="688" height="548" alt="Screenshot 2026-11-30 at 10 43 49 PM" src="https://github.com/user-attachments/assets/1c6b8845-a795-4ba6-aa93-f7a9103c40fe" />
 
+## Contact
+If you have any questions about this repository, you can contact me at kbs6427@psu.edu.
